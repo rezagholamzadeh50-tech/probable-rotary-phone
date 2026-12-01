@@ -1,85 +1,80 @@
 
 <!--
-  REZA GHOLAMZADEH | FINANCE × CODE × INTELLIGENCE
-  Personal GitHub Profile README
+  REZA GHOLAMZADEH
+  FINANCE × CODE × INTELLIGENCE
+  GitHub Profile README
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:050816,45:0B1830,100:123B50&text=REZA%20GHOLAMZADEH&fontSize=42&fontColor=E6FCFF&fontAlignY=40&desc=FINANCE%20%E2%80%A2%20CODE%20%E2%80%A2%20INTELLIGENCE&descSize=15&descAlignY=61&animation=fadeIn" alt="Reza Gholamzadeh — Finance, Code, Intelligence"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=260&color=0:050816,45:0B1830,100:123B50&text=REZA%20GHOLAMZADEH&fontSize=44&fontColor=E6FCFF&fontAlignY=39&desc=FINANCE%20%E2%9C%95%20CODE%20%E2%9C%95%20INTELLIGENCE&descSize=15&descAlignY=62&animation=fadeIn" alt="Reza Gholamzadeh — Finance, Code, Intelligence"/>
 
 <br/>
 
-<a href="https://github.com/rezagholamzadeh50-tech">
-  <img src="https://img.shields.io/badge/ENGINEERING%20MINDSET-BUILD%20IN%20PUBLIC-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Build in public"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=720&height=55&lines=Financial+Intelligence.;Python+%2F%2F+Practical+Engineering.;Automation+%3E+Repetition." alt="Financial intelligence, Python engineering, automation"/>
+
+<br/>
+
+<sub>ACCOUNTING × DATA ANALYSIS × SOFTWARE AUTOMATION</sub>
+
+<br/><br/>
+
 <a href="https://github.com/rezagholamzadeh50-tech?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-PROJECTS-123B50?style=for-the-badge&logo=codefactor&logoColor=white" alt="Explore projects"/>
+  <img src="https://img.shields.io/badge/EXPLORE_THE_LAB-67E8F9?style=for-the-badge&logo=github&logoColor=050816" alt="Explore my repositories"/>
+</a>
+
+<a href="https://github.com/rezagholamzadeh50-tech">
+  <img src="https://img.shields.io/badge/BUILDING_IN_PUBLIC-123B50?style=for-the-badge&logo=github&logoColor=white" alt="Building in public"/>
 </a>
 
 <br/><br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=67E8F9&center=true&vCenter=true&width=720&height=50&lines=Turning+financial+complexity+into+clear+systems.;Learning+Python.+Building+useful+tools.;Less+repetitive+work.+More+intelligent+workflows." alt="Animated introduction"/>
-</a>
-
-<br/>
-
-**I don't just want to understand the numbers. I want to engineer what happens next.**
-
-<br/>
-
-[About Me](#-the-mission) · [Technology](#-the-stack) · [Projects](#-the-project-lab) · [Roadmap](#-the-next-level)
+**Turning financial complexity into intelligent systems.**
 
 </div>
 
 ---
+
+## ◈ 01 — THE MISSION
+
+I'm **Reza Gholamzadeh**, an accounting graduate and MBA Marketing student developing technical skills at the intersection of finance, data, and software.
+
+My ambition is to bridge the gap between **financial knowledge and intelligent automation** — creating practical tools that make business workflows more accurate, efficient, and insightful.
 
 <div align="center">
 
-### `SYSTEM STATUS: LEARNING → BUILDING → IMPROVING`
-
-| DOMAIN | DIRECTION | OBJECTIVE |
-|:---|:---|:---|
-| `01` Finance | Financial intelligence | Understand the numbers |
-| `02` Code | Python engineering | Build reliable tools |
-| `03` Data | Analytics & reporting | Turn data into insight |
-| `04` Automation | Process improvement | Reduce repetitive work |
+| FINANCE | CODE | INTELLIGENCE |
+|:---:|:---:|:---:|
+| Understand the numbers | Engineer the process | Automate the repetitive |
 
 </div>
 
----
+I approach every problem with three questions:
 
-## ◈ The Mission
-
-I'm **Reza Gholamzadeh** — an accounting graduate and MBA Marketing student developing a technical skill set at the intersection of finance, data, and software.
-
-My ambition is to build practical systems that make financial workflows more accurate, transparent, and efficient.
-
-I approach every project with three questions:
-
-- **Can we understand it better?**
-- **Can we make it more reliable?**
-- **Can we automate the repetitive parts?**
+- Can we understand it better?
+- Can we make it more reliable?
+- Can we automate the repetitive parts?
 
 I'm learning in public, building step by step, and documenting the journey honestly.
 
 ---
 
-## ◈ The Stack
+## ◈ 02 — THE TECHNOLOGY STACK
 
 <div align="center">
 
-#### CURRENT FOUNDATIONS
+### CURRENT FOUNDATIONS
 
 <img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" alt="Python, VS Code, Git and GitHub"/>
 
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<br/>
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
 <img src="https://img.shields.io/badge/Financial_Accounting-1D3557?style=for-the-badge" alt="Financial accounting"/>
 
 <br/><br/>
 
-#### EXPLORING NEXT
+### EXPLORING NEXT
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
@@ -92,81 +87,90 @@ I'm learning in public, building step by step, and documenting the journey hones
 
 ---
 
-## ◈ The Project Lab
+## ◈ 03 — THE PROJECT LAB
 
 <div align="center">
 
-<a href="https://github.com/rezagholamzadeh50-tech?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECT_001-FINANCIAL_RECONCILIATION-0B1830?style=for-the-badge&logo=python&logoColor=67E8F9" alt="Project 001 — Financial reconciliation"/>
-</a>
+<img src="https://img.shields.io/badge/PROJECT_001-FINANCIAL_RECONCILIATION-0B1830?style=for-the-badge&logo=python&logoColor=67E8F9" alt="Project 001 — Financial reconciliation"/>
 
 ### Financial Transaction Reconciliation Engine
 
-**Turning two transaction files into a clearer picture of what matches — and what doesn't.**
+*Turning two transaction files into a clearer picture of what matches — and what doesn't.*
 
 </div>
 
-The planned tool will compare two financial datasets and help identify:
+**The problem**
+
+Comparing financial records manually can be repetitive and make discrepancies harder to spot.
+
+**The proposed solution**
+
+A Python tool that compares two transaction datasets and helps identify:
 
 - 🔎 Transactions missing from either file
-- ⚖️ Amount mismatches
+- ⚖️ Differences in transaction amounts
 - 🧾 Unmatched transaction references
 - 📊 A structured reconciliation report
 
 **Planned workflow**
 
-`CSV INPUT` → `VALIDATE` → `MATCH` → `INVESTIGATE` → `EXPORT REPORT`
+<div align="center">
+
+`CSV INPUT` → `VALIDATE` → `MATCH` → `INVESTIGATE` → `EXPORT`
+
+</div>
 
 **Planned technology:** Python · CSV · Pandas
 
-**Status:** `PLANNED — IMPLEMENTATION IN PROGRESS WHEN WORK BEGINS`
+**Status:** `PLANNED / LEARNING PROJECT`
 
-This is a learning project, not a claim of a finished financial product. Future updates will include sample data, documented logic, tests, and usage instructions.
+The project will be developed incrementally, starting with simple Python data structures and CSV files, then expanding to Pandas, better validation, and automated reports.
+
+*Implementation results will be added when the corresponding features are actually built and tested.*
 
 ---
 
-## ◈ The Next Level
+## ◈ 04 — THE LEARNING TRAJECTORY
 
 <div align="center">
 
-| PHASE | MILESTONE | STATUS |
-|:---:|:---|:---:|
-| 01 | Python fundamentals | `LEARNING` |
-| 02 | Functions, data structures & OOP | `BUILDING` |
-| 03 | NumPy & Pandas | `NEXT` |
-| 04 | Financial reconciliation project | `PLANNED` |
-| 05 | SQL & Power BI | `ON THE ROADMAP` |
-| 06 | Reusable financial automation tools | `LONG-TERM GOAL` |
+| PHASE | MILESTONE | DIRECTION |
+|:---:|:---|:---|
+| 01 | Python fundamentals | Building foundations |
+| 02 | Functions, data structures and OOP | Strengthening core skills |
+| 03 | NumPy and Pandas | Data analysis |
+| 04 | Financial reconciliation project | Practical application |
+| 05 | SQL and Power BI | Business intelligence |
+| 06 | Reusable financial automation tools | Long-term goal |
 
 </div>
 
-The objective isn't to collect technologies. It's to learn how to use them together to solve real problems.
+My objective isn't to collect technologies. It's to learn how to use them together to solve real business problems.
 
 ---
 
-## ◈ GitHub Telemetry
+## ◈ 05 — GITHUB TELEMETRY
 
 <div align="center">
 
 <a href="https://github.com/rezagholamzadeh50-tech">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rezagholamzadeh50-tech&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=DCE8F7&icon_color=67E8F9&rank_icon=github" alt="GitHub account statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rezagholamzadeh50-tech&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=DCE8F7&icon_color=67E8F9&rank_icon=github" alt="GitHub statistics"/>
 </a>
-
 <a href="https://github.com/rezagholamzadeh50-tech">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezagholamzadeh50-tech&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=DCE8F7" alt="Most-used public repository languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezagholamzadeh50-tech&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=DCE8F7" alt="Most-used public repository languages"/>
 </a>
 
-<br/>
+<br/><br/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=rezagholamzadeh50-tech&hide_border=true&background=050816&ring=67E8F9&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=DCE8F7&dates=94A3B8" alt="GitHub contribution streak"/>
 
-<sub>Statistics depend on actual public repository activity and third-party service availability.</sub>
+<sub>Statistics depend on actual GitHub activity, public repositories, and third-party service availability.</sub>
 
 </div>
 
 ---
 
-## ◈ The Principle
+## ◈ 06 — THE PRINCIPLE
 
 <div align="center">
 
@@ -176,15 +180,20 @@ The objective isn't to collect technologies. It's to learn how to use them toget
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:123B50,50:0B1830,100:050816&section=footer" width="100%" alt="Finance, code and intelligence — footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:123B50,50:0B1830,100:050816&section=footer" alt="Finance, Code, Intelligence"/>
 
-**REZA GHOLAMZADEH**  
+**REZA GHOLAMZADEH**
+
 <sub>FINANCE × CODE × INTELLIGENCE</sub>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/rezagholamzadeh50-tech?tab=repositories">
   Explore my repositories →
 </a>
+
+<br/><br/>
+
+<sub>Learn continuously. Build with purpose. Automate what matters.</sub>
 
 </div>
